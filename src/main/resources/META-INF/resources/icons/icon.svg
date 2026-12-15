@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pengaduan Fasilitas Kampus">
+  <rect width="64" height="64" rx="14" fill="#1676f3"/>
+  <path d="M32 12 14 24v4h36v-4L32 12Zm-14 20v14h6V32h-6Zm11 0v14h6V32h-6Zm11 0v14h6V32h-6ZM14 50h36v4H14v-4Z" fill="#fff"/>
+</svg>

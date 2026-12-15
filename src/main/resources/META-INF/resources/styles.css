@@ -1,0 +1,150 @@
+/* =====================================================================
+   Tema "Bunga Krem" - Aplikasi Pengaduan Fasilitas Kampus
+   Konsep: kertas krem hangat bermotif bunga kecil, aksen kuning-emas.
+   Hanya CSS (tanpa ubah kode Java), di atas tema Lumo bawaan Vaadin.
+   ===================================================================== */
+html {
+    /* palet */
+    --lumo-primary-color: #A9690F;
+    --lumo-primary-color-50pct: rgba(169, 105, 15, .5);
+    --lumo-primary-color-10pct: rgba(228, 155, 43, .16);
+    --lumo-primary-text-color: #8F5809;
+    --lumo-base-color: #FFFDF6;
+    --lumo-body-text-color: #3B2F22;
+    --lumo-header-text-color: #2B2016;
+    --lumo-secondary-text-color: #7A6A57;
+    --lumo-tertiary-text-color: #9A8B77;
+    --lumo-contrast-5pct: rgba(120, 85, 30, .06);
+    --lumo-contrast-10pct: rgba(120, 85, 30, .11);
+    --lumo-contrast-20pct: rgba(120, 85, 30, .20);
+    --lumo-contrast-30pct: rgba(120, 85, 30, .30);
+    --lumo-contrast-50pct: rgba(90, 62, 22, .52);
+    --lumo-contrast-60pct: rgba(90, 62, 22, .62);
+    --lumo-contrast-70pct: rgba(70, 48, 18, .72);
+    --lumo-contrast-90pct: rgba(50, 34, 12, .90);
+    --lumo-border-radius-m: 12px;
+    --lumo-border-radius-l: 20px;
+    --lumo-font-family: "Segoe UI", "Helvetica Neue", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    --bunga-cream: #FBF1D9;
+    --bunga-gold: #E9A93B;
+    --bunga-shadow: 0 10px 30px rgba(140, 95, 25, .14), 0 2px 6px rgba(140, 95, 25, .08);
+
+    background-color: var(--bunga-cream);
+    background-image:
+        radial-gradient(ellipse at 15% 0%, rgba(255, 255, 255, .85), transparent 55%),
+        radial-gradient(ellipse at 100% 100%, rgba(244, 201, 93, .28), transparent 50%),
+        linear-gradient(rgba(255, 249, 232, .42), rgba(255, 249, 232, .42)),
+        url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27260%27 height=%27270%27 viewBox=%270 0 260 270%27%3E%3Cdefs%3E%3Cg id=%27y%27%3E%3Cg fill=%27%23F4C95D%27%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(0)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(72)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(144)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(216)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(288)%27/%3E%3C/g%3E%3Ccircle r=%272.6%27 fill=%27%23E49B2B%27/%3E%3C/g%3E%3Cg id=%27c%27%3E%3Cg fill=%27%23FFFBF0%27 stroke=%27%23EBDDB8%27 stroke-width=%27.6%27%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(0)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(72)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(144)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(216)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(288)%27/%3E%3C/g%3E%3Ccircle r=%272.6%27 fill=%27%23F2C14E%27/%3E%3C/g%3E%3Cg id=%27s%27 fill=%27none%27 stroke=%27%23C9B98A%27 stroke-width=%271.1%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M0 24 Q4 10 2 -6%27/%3E%3Cpath d=%27M2 8 Q10 4 12 -2%27/%3E%3Cpath d=%27M1 14 Q-8 10 -10 4%27/%3E%3Cg fill=%27%23F6E3B0%27 stroke=%27none%27%3E%3Ccircle cx=%272%27 cy=%27-7%27 r=%272.6%27/%3E%3Ccircle cx=%2712%27 cy=%27-3%27 r=%272.2%27/%3E%3Ccircle cx=%27-10%27 cy=%273%27 r=%272.2%27/%3E%3C/g%3E%3C/g%3E%3C/defs%3E%3Cuse href=%27%23y%27 transform=%27translate(40 52) scale(1.0)%27/%3E%3Cuse href=%27%23c%27 transform=%27translate(150 34) scale(0.8)%27/%3E%3Cuse href=%27%23s%27 transform=%27translate(210 70) scale(1)%27/%3E%3Cuse href=%27%23c%27 transform=%27translate(84 128) scale(1.15)%27/%3E%3Cuse href=%27%23y%27 transform=%27translate(190 150) scale(0.75)%27/%3E%3Cuse href=%27%23s%27 transform=%27translate(30 196) scale(1)%27/%3E%3Cuse href=%27%23y%27 transform=%27translate(132 204) scale(0.9)%27/%3E%3Cuse href=%27%23c%27 transform=%27translate(226 222) scale(0.7)%27/%3E%3Cuse href=%27%23c%27 transform=%27translate(60 246) scale(0.6)%27/%3E%3C/svg%3E");
+    background-size: auto, auto, auto, 340px 354px;
+    background-attachment: fixed, fixed, fixed, scroll;
+    min-height: 100%;
+}
+body { background: transparent; color: var(--lumo-body-text-color); }
+::selection { background: rgba(244, 201, 93, .5); }
+
+/* Kerangka halaman */
+vaadin-app-layout { background: transparent !important; }
+vaadin-app-layout::part(navbar) {
+    background: rgba(255, 253, 246, .82);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--lumo-contrast-10pct);
+    box-shadow: 0 4px 18px rgba(140, 95, 25, .08);
+}
+vaadin-app-layout::part(drawer) {
+    background: rgba(255, 251, 238, .88);
+    backdrop-filter: blur(10px);
+    border-inline-end: 1px solid var(--lumo-contrast-10pct);
+}
+vaadin-app-layout h1 { color: #7A4A08; font-weight: 700; letter-spacing: .2px; }
+vaadin-side-nav-item::part(item) { border-radius: 12px; }
+vaadin-side-nav-item[current]::part(item) {
+    background: linear-gradient(90deg, rgba(244, 201, 93, .38), rgba(244, 201, 93, .10));
+    color: #7A4A08;
+    font-weight: 600;
+}
+h1, h2, h3, h4 { color: var(--lumo-header-text-color); }
+
+/* Tombol */
+vaadin-button { border-radius: 999px; font-weight: 600; transition: transform .15s ease, box-shadow .15s ease; }
+vaadin-button[theme~="primary"] {
+    background-image: linear-gradient(135deg, #D79A25, #A9690F);
+    box-shadow: 0 4px 12px rgba(169, 105, 15, .30);
+}
+vaadin-button[theme~="primary"]:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(169, 105, 15, .38); }
+
+/* Isian & tabel */
+vaadin-text-field, vaadin-password-field, vaadin-text-area, vaadin-select, vaadin-combo-box, vaadin-date-picker {
+    --vaadin-input-field-background: rgba(255, 255, 255, .75);
+}
+vaadin-grid {
+    background: rgba(255, 253, 246, .88);
+    border: 1px solid var(--lumo-contrast-10pct);
+    border-radius: var(--lumo-border-radius-l);
+    box-shadow: var(--bunga-shadow);
+    overflow: hidden;
+}
+vaadin-dialog-overlay::part(overlay), vaadin-confirm-dialog-overlay::part(overlay) {
+    border-radius: var(--lumo-border-radius-l);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-30 -30 60 60%27%3E%3Cdefs%3E%3Cg id=%27y%27%3E%3Cg fill=%27%23F4C95D%27%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(0)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(72)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(144)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(216)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(288)%27/%3E%3C/g%3E%3Ccircle r=%272.6%27 fill=%27%23E49B2B%27/%3E%3C/g%3E%3Cg id=%27c%27%3E%3Cg fill=%27%23FFFBF0%27 stroke=%27%23EBDDB8%27 stroke-width=%27.6%27%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(0)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(72)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(144)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(216)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(288)%27/%3E%3C/g%3E%3Ccircle r=%272.6%27 fill=%27%23F2C14E%27/%3E%3C/g%3E%3Cg id=%27s%27 fill=%27none%27 stroke=%27%23C9B98A%27 stroke-width=%271.1%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M0 24 Q4 10 2 -6%27/%3E%3Cpath d=%27M2 8 Q10 4 12 -2%27/%3E%3Cpath d=%27M1 14 Q-8 10 -10 4%27/%3E%3Cg fill=%27%23F6E3B0%27 stroke=%27none%27%3E%3Ccircle cx=%272%27 cy=%27-7%27 r=%272.6%27/%3E%3Ccircle cx=%2712%27 cy=%27-3%27 r=%272.2%27/%3E%3Ccircle cx=%27-10%27 cy=%273%27 r=%272.2%27/%3E%3C/g%3E%3C/g%3E%3C/defs%3E%3Cuse href=%27%23y%27 transform=%27translate(-9 -2) scale(1.5)%27/%3E%3Cuse href=%27%23c%27 transform=%27translate(11 -9) scale(1.1)%27/%3E%3Cuse href=%27%23y%27 transform=%27translate(7 13) scale(.8)%27/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right -14px top -14px;
+    background-size: 96px;
+}
+
+/* Kartu statistik */
+.stat-card {
+    background: rgba(255, 253, 246, .92);
+    border: 1px solid var(--lumo-contrast-10pct);
+    border-top: 4px solid var(--bunga-gold);
+    border-radius: var(--lumo-border-radius-l);
+    box-shadow: var(--bunga-shadow);
+    padding: var(--lumo-space-m) var(--lumo-space-l);
+    min-width: 140px;
+    text-align: center;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.stat-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(140, 95, 25, .20); }
+.stat-card .stat-number { font-size: var(--lumo-font-size-xxxl); font-weight: 800; line-height: 1.1; color: #8F5809; }
+.stat-card .stat-label { color: var(--lumo-secondary-text-color); font-size: var(--lumo-font-size-s); }
+
+.history-item { color: var(--lumo-secondary-text-color); font-size: var(--lumo-font-size-s); }
+.reply-box {
+    background: linear-gradient(135deg, rgba(244, 201, 93, .22), rgba(255, 251, 238, .9));
+    border-left: 4px solid var(--bunga-gold);
+    border-radius: var(--lumo-border-radius-m);
+    padding: var(--lumo-space-s) var(--lumo-space-m);
+}
+
+/* Kartu Masuk / Daftar */
+.auth-card {
+    background: rgba(255, 253, 246, .93);
+    border: 1px solid rgba(233, 169, 59, .35);
+    border-radius: 24px;
+    box-shadow: var(--bunga-shadow);
+    padding: var(--lumo-space-xl);
+    width: min(400px, 100%);
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--lumo-space-s);
+    animation: bunga-muncul .5s ease both;
+}
+.auth-card::before {
+    content: "";
+    display: block;
+    height: 76px;
+    background: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-30 -30 60 60%27%3E%3Cdefs%3E%3Cg id=%27y%27%3E%3Cg fill=%27%23F4C95D%27%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(0)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(72)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(144)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(216)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(288)%27/%3E%3C/g%3E%3Ccircle r=%272.6%27 fill=%27%23E49B2B%27/%3E%3C/g%3E%3Cg id=%27c%27%3E%3Cg fill=%27%23FFFBF0%27 stroke=%27%23EBDDB8%27 stroke-width=%27.6%27%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(0)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(72)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(144)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(216)%27/%3E%3Cellipse cx=%270%27 cy=%27-7%27 rx=%274.2%27 ry=%277%27 transform=%27rotate(288)%27/%3E%3C/g%3E%3Ccircle r=%272.6%27 fill=%27%23F2C14E%27/%3E%3C/g%3E%3Cg id=%27s%27 fill=%27none%27 stroke=%27%23C9B98A%27 stroke-width=%271.1%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M0 24 Q4 10 2 -6%27/%3E%3Cpath d=%27M2 8 Q10 4 12 -2%27/%3E%3Cpath d=%27M1 14 Q-8 10 -10 4%27/%3E%3Cg fill=%27%23F6E3B0%27 stroke=%27none%27%3E%3Ccircle cx=%272%27 cy=%27-7%27 r=%272.6%27/%3E%3Ccircle cx=%2712%27 cy=%27-3%27 r=%272.2%27/%3E%3Ccircle cx=%27-10%27 cy=%273%27 r=%272.2%27/%3E%3C/g%3E%3C/g%3E%3C/defs%3E%3Cuse href=%27%23y%27 transform=%27translate(-9 -2) scale(1.5)%27/%3E%3Cuse href=%27%23c%27 transform=%27translate(11 -9) scale(1.1)%27/%3E%3Cuse href=%27%23y%27 transform=%27translate(7 13) scale(.8)%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.auth-card h2 { text-align: center; margin: 0; font-weight: 800; color: #7A4A08; }
+.auth-card p { text-align: center; margin: 0 0 var(--lumo-space-s); color: var(--lumo-secondary-text-color); }
+.auth-card a { text-align: center; font-weight: 600; color: #8F5809; }
+
+@keyframes bunga-muncul { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+    .auth-card { animation: none; }
+    vaadin-button, .stat-card { transition: none; }
+}
+@media (max-width: 600px) {
+    html { background-size: auto, auto, auto, 250px 260px; }
+    .stat-card { min-width: 110px; }
+}

@@ -1,0 +1,19 @@
+# rahasia dan data lokal
+.env
+uploads/
+
+# build
+target/
+node_modules/
+.vaadin/
+frontend/generated/
+package.json
+package-lock.json
+tsconfig.json
+types.d.ts
+vite.config.ts
+vite.generated.ts
+
+# IDE (folder .vscode sengaja ikut di-commit)
+.idea/
+*.iml

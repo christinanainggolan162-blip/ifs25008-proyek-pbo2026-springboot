@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Jalankan Aplikasi",
+      "request": "launch",
+      "mainClass": "org.delcom.u11s25008springbootcampuscomplaint.App",
+      "projectName": "11S25008-proyek-pbo2026-springboot-campuscomplaint",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

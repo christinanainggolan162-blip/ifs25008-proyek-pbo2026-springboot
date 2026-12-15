@@ -1,0 +1,16 @@
+# Profil test: H2 dalam mode PostgreSQL (tidak butuh PostgreSQL asli di CI).
+spring:
+  datasource:
+    url: jdbc:h2:mem:proyek_pbo2026_campuscomplaint_test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+
+app:
+  root-username: admin
+  root-password: Rahasia123
+  upload-dir: target/test-uploads
+  ai:
+    endpoint: http://localhost/unused
+    key: ""
+    model: test-model
