@@ -9,8 +9,8 @@ import com.vaadin.flow.component.Key;
 import com.vaadin.flow.component.UI;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
-import com.vaadin.flow.component.html.Div;
-import com.vaadin.flow.component.html.H2;
+import com.vaadin.flow.component.html.H1;
+import com.vaadin.flow.component.html.Main;
 import com.vaadin.flow.component.html.Paragraph;
 import com.vaadin.flow.component.orderedlayout.FlexComponent;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
@@ -58,7 +58,7 @@ public class LoginView extends VerticalLayout implements PublicView {
             }
         });
 
-        Div card = new Div(new H2("Pengaduan Fasilitas Kampus"),
+        Main card = new Main(new H1("Pengaduan Fasilitas Kampus"),
                 new Paragraph("Silakan masuk untuk melanjutkan"),
                 username, password, progress, login,
                 new RouterLink("Belum punya akun? Daftar", RegisterView.class));

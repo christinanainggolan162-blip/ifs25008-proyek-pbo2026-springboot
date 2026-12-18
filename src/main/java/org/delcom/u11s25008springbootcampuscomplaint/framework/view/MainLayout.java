@@ -29,7 +29,10 @@ public class MainLayout extends AppLayout {
         Image logo = new Image("/icons/icon.svg", "Logo");
         logo.setHeight("28px");
 
-        HorizontalLayout header = new HorizontalLayout(new DrawerToggle(), logo, title, who, logout);
+        DrawerToggle toggle = new DrawerToggle();
+        toggle.setAriaLabel("Buka menu navigasi");
+
+        HorizontalLayout header = new HorizontalLayout(toggle, logo, title, who, logout);
         header.setWidthFull();
         header.setAlignItems(FlexComponent.Alignment.CENTER);
         header.expand(title);

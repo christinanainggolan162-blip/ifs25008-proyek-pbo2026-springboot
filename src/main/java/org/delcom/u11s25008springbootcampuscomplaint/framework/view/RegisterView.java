@@ -6,8 +6,8 @@ import org.delcom.u11s25008springbootcampuscomplaint.usecase.AuthUseCase;
 import com.vaadin.flow.component.UI;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
-import com.vaadin.flow.component.html.Div;
-import com.vaadin.flow.component.html.H2;
+import com.vaadin.flow.component.html.H1;
+import com.vaadin.flow.component.html.Main;
 import com.vaadin.flow.component.orderedlayout.FlexComponent;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
 import com.vaadin.flow.component.progressbar.ProgressBar;
@@ -60,7 +60,7 @@ public class RegisterView extends VerticalLayout implements PublicView {
             }
         });
 
-        Div card = new Div(new H2("Daftar Akun Mahasiswa"), username, name, password, confirm, progress, register,
+        Main card = new Main(new H1("Daftar Akun Mahasiswa"), username, name, password, confirm, progress, register,
                 new RouterLink("Sudah punya akun? Masuk", LoginView.class));
         card.addClassName("auth-card");
         add(card);

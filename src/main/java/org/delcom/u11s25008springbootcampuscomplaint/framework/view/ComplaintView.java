@@ -62,18 +62,21 @@ public class ComplaintView extends VerticalLayout {
     }
 
     private HorizontalLayout buildToolbar() {
+        search.setLabel("Cari");
         search.setPlaceholder("Cari judul / gedung / ruangan");
         search.setPrefixComponent(VaadinIcon.SEARCH.create());
         search.setClearButtonVisible(true);
         search.setValueChangeMode(ValueChangeMode.LAZY);
         search.addValueChangeListener(e -> refresh());
 
+        statusFilter.setLabel("Status");
         statusFilter.setPlaceholder("Semua status");
         statusFilter.setItems(ComplaintStatus.values());
         statusFilter.setItemLabelGenerator(ComplaintStatus::getLabel);
         statusFilter.setClearButtonVisible(true);
         statusFilter.addValueChangeListener(e -> refresh());
 
+        sort.setLabel("Urutkan");
         sort.setItems(SortOption.values());
         sort.setItemLabelGenerator(SortOption::getLabel);
         sort.setValue(SortOption.NEWEST);
