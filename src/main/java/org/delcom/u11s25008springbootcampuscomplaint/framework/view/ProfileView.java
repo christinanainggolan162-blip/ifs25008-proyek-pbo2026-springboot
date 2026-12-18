@@ -13,6 +13,7 @@ import com.vaadin.flow.component.html.H2;
 import com.vaadin.flow.component.html.Image;
 import com.vaadin.flow.component.html.Span;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
+import com.vaadin.flow.component.textfield.Autocomplete;
 import com.vaadin.flow.component.textfield.PasswordField;
 import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.component.upload.Upload;
@@ -47,6 +48,8 @@ public class ProfileView extends VerticalLayout {
         name.setWidthFull();
         PasswordField password = new PasswordField("Password baru (min. " + AuthUseCase.MIN_PASSWORD + " karakter; kosongkan jika tidak diganti)");
         password.setWidthFull();
+        name.setAutocomplete(Autocomplete.NAME);
+        password.setAutocomplete(Autocomplete.NEW_PASSWORD);
 
         Upload upload = new Upload(UploadHandler.inMemory((meta, data) -> {
             pendingBytes = data;

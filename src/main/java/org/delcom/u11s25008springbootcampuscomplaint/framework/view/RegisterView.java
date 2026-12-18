@@ -6,11 +6,12 @@ import org.delcom.u11s25008springbootcampuscomplaint.usecase.AuthUseCase;
 import com.vaadin.flow.component.UI;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
+import com.vaadin.flow.component.html.Div;
 import com.vaadin.flow.component.html.H1;
-import com.vaadin.flow.component.html.Main;
 import com.vaadin.flow.component.orderedlayout.FlexComponent;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
 import com.vaadin.flow.component.progressbar.ProgressBar;
+import com.vaadin.flow.component.textfield.Autocomplete;
 import com.vaadin.flow.component.textfield.PasswordField;
 import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.router.PageTitle;
@@ -23,6 +24,7 @@ public class RegisterView extends VerticalLayout implements PublicView {
 
     public RegisterView(AuthUseCase auth) {
         setSizeFull();
+        getElement().setAttribute("role", "main");
         setAlignItems(FlexComponent.Alignment.CENTER);
         setJustifyContentMode(FlexComponent.JustifyContentMode.CENTER);
 
@@ -34,6 +36,10 @@ public class RegisterView extends VerticalLayout implements PublicView {
         name.setWidthFull();
         password.setWidthFull();
         confirm.setWidthFull();
+        username.setAutocomplete(Autocomplete.USERNAME);
+        name.setAutocomplete(Autocomplete.NAME);
+        password.setAutocomplete(Autocomplete.NEW_PASSWORD);
+        confirm.setAutocomplete(Autocomplete.NEW_PASSWORD);
         NativeIds.set(username, "register-username");
         NativeIds.set(password, "register-password");
 
@@ -60,7 +66,7 @@ public class RegisterView extends VerticalLayout implements PublicView {
             }
         });
 
-        Main card = new Main(new H1("Daftar Akun Mahasiswa"), username, name, password, confirm, progress, register,
+        Div card = new Div(new H1("Daftar Akun Mahasiswa"), username, name, password, confirm, progress, register,
                 new RouterLink("Sudah punya akun? Masuk", LoginView.class));
         card.addClassName("auth-card");
         add(card);

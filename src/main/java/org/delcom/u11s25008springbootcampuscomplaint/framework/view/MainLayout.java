@@ -2,6 +2,7 @@ package org.delcom.u11s25008springbootcampuscomplaint.framework.view;
 
 import org.delcom.u11s25008springbootcampuscomplaint.domain.entity.User;
 import org.delcom.u11s25008springbootcampuscomplaint.framework.auth.AuthSession;
+import com.vaadin.flow.component.HasElement;
 import com.vaadin.flow.component.applayout.AppLayout;
 import com.vaadin.flow.component.applayout.DrawerToggle;
 import com.vaadin.flow.component.button.Button;
@@ -29,14 +30,13 @@ public class MainLayout extends AppLayout {
         Image logo = new Image("/icons/icon.svg", "Logo");
         logo.setHeight("28px");
 
-        DrawerToggle toggle = new DrawerToggle();
-        toggle.setAriaLabel("Buka menu navigasi");
-
-        HorizontalLayout header = new HorizontalLayout(toggle, logo, title, who, logout);
+        HorizontalLayout header = new HorizontalLayout(new DrawerToggle(), logo, title, who, logout);
         header.setWidthFull();
         header.setAlignItems(FlexComponent.Alignment.CENTER);
         header.expand(title);
         header.getStyle().set("padding-right", "var(--lumo-space-m)");
+        // Landmark aksesibilitas: header = banner
+        header.getElement().setAttribute("role", "banner");
         addToNavbar(header);
 
         SideNav nav = new SideNav();
@@ -47,6 +47,16 @@ public class MainLayout extends AppLayout {
             nav.addItem(new SideNavItem("Pengaduan Pengguna", UserComplaintsView.class, VaadinIcon.CLIPBOARD_USER.create()));
         }
         nav.addItem(new SideNavItem("Profil", ProfileView.class, VaadinIcon.USER.create()));
+        nav.getElement().setAttribute("aria-label", "Menu utama");
         addToDrawer(nav);
+    }
+
+    /** Konten halaman aktif dibungkus landmark main (satu per halaman) agar lolos audit Axe. */
+    @Override
+    public void showRouterLayoutContent(HasElement content) {
+        super.showRouterLayoutContent(content);
+        if (content != null) {
+            content.getElement().setAttribute("role", "main");
+        }
     }
 }

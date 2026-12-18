@@ -9,12 +9,13 @@ import com.vaadin.flow.component.Key;
 import com.vaadin.flow.component.UI;
 import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
+import com.vaadin.flow.component.html.Div;
 import com.vaadin.flow.component.html.H1;
-import com.vaadin.flow.component.html.Main;
 import com.vaadin.flow.component.html.Paragraph;
 import com.vaadin.flow.component.orderedlayout.FlexComponent;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
 import com.vaadin.flow.component.progressbar.ProgressBar;
+import com.vaadin.flow.component.textfield.Autocomplete;
 import com.vaadin.flow.component.textfield.PasswordField;
 import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.router.PageTitle;
@@ -27,6 +28,7 @@ public class LoginView extends VerticalLayout implements PublicView {
 
     public LoginView(AuthUseCase auth) {
         setSizeFull();
+        getElement().setAttribute("role", "main");
         setAlignItems(FlexComponent.Alignment.CENTER);
         setJustifyContentMode(FlexComponent.JustifyContentMode.CENTER);
 
@@ -34,6 +36,8 @@ public class LoginView extends VerticalLayout implements PublicView {
         PasswordField password = new PasswordField("Password");
         username.setWidthFull();
         password.setWidthFull();
+        username.setAutocomplete(Autocomplete.USERNAME);
+        password.setAutocomplete(Autocomplete.CURRENT_PASSWORD);
         // ID elemen uji ada di <input slot="input"> native
         NativeIds.set(username, "login-username");
         NativeIds.set(password, "login-password");
@@ -58,7 +62,7 @@ public class LoginView extends VerticalLayout implements PublicView {
             }
         });
 
-        Main card = new Main(new H1("Pengaduan Fasilitas Kampus"),
+        Div card = new Div(new H1("Pengaduan Fasilitas Kampus"),
                 new Paragraph("Silakan masuk untuk melanjutkan"),
                 username, password, progress, login,
                 new RouterLink("Belum punya akun? Daftar", RegisterView.class));
