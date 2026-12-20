@@ -139,7 +139,9 @@ vaadin-dialog-overlay::part(overlay), vaadin-confirm-dialog-overlay::part(overla
 .auth-card p { text-align: center; margin: 0 0 var(--lumo-space-s); color: var(--lumo-secondary-text-color); }
 .auth-card a { text-align: center; font-weight: 600; color: #8F5809; }
 
-@keyframes bunga-muncul { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+/* Hanya transform, TANPA opacity: elemen yang mulai dari opacity 0 tidak dihitung sebagai LCP oleh Chrome
+   sehingga Lighthouse gagal menghitung LCP/TBT/TTI (skor Performance anjlok). */
+@keyframes bunga-muncul { from { transform: translateY(12px); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) {
     .auth-card { animation: none; }
     vaadin-button, .stat-card { transition: none; }
