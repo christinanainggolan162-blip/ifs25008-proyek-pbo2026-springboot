@@ -153,3 +153,15 @@ vaadin-dialog-overlay::part(overlay), vaadin-confirm-dialog-overlay::part(overla
 
 /* Indikator koneksi Vaadin berada di luar landmark (pelanggaran Axe 'region'); sembunyikan karena status 'Online' tidak perlu ditampilkan. */
 vaadin-connection-indicator { display: none !important; }
+
+/* Splash awal: konten statis di HTML bootstrap (judul H1 + landmark main) yang tampil sebelum Vaadin selesai dimuat.
+   Otomatis disembunyikan begitu tampilan aplikasi (layout Vaadin) sudah dirender. */
+#boot-splash {
+    position: fixed; inset: 0; z-index: 1;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: .5rem; padding: 1rem; text-align: center; pointer-events: none;
+    color: #7A4A08;
+}
+#boot-splash h1 { margin: 0; font-size: clamp(1.75rem, 7vw, 3rem); font-weight: 800; }
+#boot-splash p { margin: 0; color: #5C4A32; }
+body:has(vaadin-app-layout, vaadin-vertical-layout, vaadin-horizontal-layout) #boot-splash { display: none; }
